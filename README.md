@@ -52,8 +52,6 @@ Follow the on-screen instructions to enter the target host and port range.
 
 ## 📸 Screenshots
 
-Screenshots demonstrating the port scanning and banner grabbing functionality will be added here.
-
 ## 📚 Learning Outcomes
 
 Through this project, I explored:
@@ -72,8 +70,6 @@ Only scan systems that you own or have explicit permission to test.
 
 ## 👨‍💻 Author
 
-**Your Name**
+Hirun Niluminda Indrachapa
 
 Cybersecurity Student | Python | Networking | Linux
-
-GitHub: https://github.com/YOUR-USERNAME
