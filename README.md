@@ -31,7 +31,7 @@ The scanner attempts to establish TCP connections to specified ports on a target
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/python-port-scanner.git
+git clone https://github.com/niluminda-weerakkodi//python-port-scanner.git
 ```
 
 Navigate to the project directory:
